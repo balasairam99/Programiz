@@ -1,21 +1,17 @@
-import java.util.Scanner;
+
 
 public class Main {
     public static void main(String[] args) {
-    //Check whether an alphabet is an VOWEL or Consonent
-    Scanner sc = new Scanner(System.in);
-    System.out.print("Enter a character : ");
-    String chr = sc.nextLine().toLowerCase();
-        if(chr.equals("a") || chr.equals("e") || chr.equals("i") || chr.equals("o") || chr.equals("u")){
-            System.out.print("Vowel");
-        }else{
-            System.out.print("Consonent");
+        int num1 = 3, num2 = 5, num3 = 4;
+        int largest = num1;
+
+        if (num2 > largest) {
+            largest = num2;
+        }
+        if (num3 > largest) {
+            largest = num3;
         }
 
-
-    
-    sc.close();
-
-
+        System.out.print("Largest : " + largest);
     }
 }
