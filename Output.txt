@@ -1,1 +1,1 @@
-Sum : 19.440000
+ASCII Value of 'A' : 65
