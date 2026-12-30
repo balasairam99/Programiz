@@ -1,2 +1,2 @@
-Remainder : 1.0
-Quotient : 6.25
+a = 4
+b = 3
