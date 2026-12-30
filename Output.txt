@@ -1,0 +1,2 @@
+Enter a number : 5
+Number is : 5
