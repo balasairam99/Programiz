@@ -4,8 +4,9 @@ public class Main {
     public static void main(String[] args) {
     
        
-      int num1 = 5;
-      int num2 = 3;
-      System.out.printf("Sum : %d", num1+num2);
+      double num1 = 5.4;
+      double num2 = 3.6;
+      double mul = num1 * num2;
+      System.out.printf("Sum : %f", mul);
     }
 }
