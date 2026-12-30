@@ -1,11 +1,11 @@
-import java.util.Scanner;
+
 
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a number : ");
-       int num = sc.nextInt();
-       System.out.print("Number is : "+num);
-       sc.close();
+    
+       
+      int num1 = 5;
+      int num2 = 3;
+      System.out.printf("Sum : %d", num1+num2);
     }
 }
