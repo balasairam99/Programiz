@@ -1,2 +1,2 @@
-a = 4
-b = 3
+Enter a number : 0
+Even
