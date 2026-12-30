@@ -1,2 +1,2 @@
-Enter a number : 0
-Even
+Enter a character : a
+Vowel
