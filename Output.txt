@@ -1,2 +1,3 @@
-Ente fibonacci up to : 8
-0 1 1 2 3 5 8 13 
+Ente number1 : 16
+Enter number2 : 24
+GCD = 8
