@@ -1,2 +1,2 @@
-Enter number : 0.0
-Neither Positive Nor Negative
+Enter a character : @
+@ not a alphabet
