@@ -1,2 +1,2 @@
-Enter a character : @
-@ not a alphabet
+Enter 'n' value : 5
+Sum : 15
