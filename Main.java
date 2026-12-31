@@ -1,19 +1,17 @@
+import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-        //Leap Year
-        int year = 2012;
-        if(year % 4 == 0){
-            if(year % 100 != 0){
-                System.out.print("Leap Year");
-            }else{
-                if(year % 400 == 0){
-                    System.out.print("Leap Year");
-                }else{
-                    System.out.print("Not a leap Year");
-                }
-            }
-        }else{
-            System.out.print("Not a Leap Year");
-        }
+       Scanner sc = new Scanner(System.in);
+       System.out.print("Enter number : ");
+       float num = sc.nextFloat();
+       if(num > 0 ){
+        System.out.print("Positive number");
+       }
+       else if(num < 0){
+        System.out.print("Negative number");
+       }else{
+        System.out.print("Neither Positive Nor Negative");
+       }
+       sc.close();
     }
 }
