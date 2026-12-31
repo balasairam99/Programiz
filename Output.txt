@@ -1,2 +1,2 @@
-Enter 'n' value : 5
-Sum : 15
+Enter  value : 3
+Factorial : 6
