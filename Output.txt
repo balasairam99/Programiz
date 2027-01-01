@@ -1,3 +1,2 @@
-Enter a word: madam
-Reversed word : madam
-PalinDrome
+Enter a number: 1
+Prime Number can not be zero or less than one.

@@ -1,21 +1,28 @@
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-     //PalinDrome
+     //Prime or Not
      Scanner sc = new Scanner(System.in);
-     System.out.print("Enter a word: ");
-     String word = sc.nextLine();
-     String rev = "";
-     for(int i = word.length() - 1 ; i >= 0; i--){
-        rev = rev + word.charAt(i);
+     System.out.print("Enter a number: ");
+     int num = sc.nextInt();
+     boolean value = true;
+     if(num <= 1){
+      System.out.print("Prime Number can not be zero or less than one.");
+      sc.close();
+      return;
      }
-     System.out.println("Reversed word : " + rev);
-    if(word.equals(rev)){
-        System.out.print("PalinDrome");
+     for(int i = 2; i < num; i++){
+       if(num%i == 0) {
+        value = false;
+       }
+     }
+    if(value){
+                System.out.print("prime Number");
     }else{
-        System.out.print("Not a PalinDrome");
+                System.out.print("Not a Prime Number");
     }
-     sc.close();
+
+    sc.close();
     
     }
 }
