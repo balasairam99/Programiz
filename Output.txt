@@ -1,2 +1,2 @@
-Enter numbers : 897456123
-Total numbers : 9
+Enter numbers : 321
+Reversed Number : 123

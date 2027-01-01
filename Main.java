@@ -1,25 +1,24 @@
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-     //Count Number of Digits In an Integer
+     //Reverse a Number
      Scanner sc = new Scanner(System.in);
      System.out.print("Enter numbers : ");
      int num = sc.nextInt();
-     
-     int count = 0;
-     //54321
-     while(true){
-       // rem = num%10;
-        num = num/10;
-        count++;
+    String rev = "";
+    int temp = 0;
+    while(true){
+        temp = num % 10;
+        rev = rev + temp ;
+        num = num / 10;
         if(num == 0){
             break;
         }
-        
-        sc.close();
-     }
-     System.out.print("Total numbers : " + count);
+
+    }
      
+    System.out.print("Reversed Number : " + rev);
+    sc.close();     
       
     }
 }
