@@ -1,24 +1,18 @@
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-     //Reverse a Number
+     //power 
      Scanner sc = new Scanner(System.in);
-     System.out.print("Enter numbers : ");
-     int num = sc.nextInt();
-    String rev = "";
-    int temp = 0;
-    while(true){
-        temp = num % 10;
-        rev = rev + temp ;
-        num = num / 10;
-        if(num == 0){
-            break;
-        }
-
+     System.out.print("Enter a number : ");
+     int num1 = sc.nextInt();
+     System.out.print("Enter the power of Above Number : ");
+     int power = sc.nextInt();
+    int temp = 1;
+     for(int i = 1; i <= power; i++){
+          temp = temp * num1; 
     }
-     
-    System.out.print("Reversed Number : " + rev);
-    sc.close();     
-      
+     System.out.print(num1 + " Power " + power + " is : "+ temp);
+     sc.close();
+    
     }
 }

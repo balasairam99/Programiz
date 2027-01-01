@@ -1,2 +1,3 @@
-Enter numbers : 321
-Reversed Number : 123
+Enter a number : 5
+Enter the power of Above Number : 3
+5 Power 3 is : 125
