@@ -1,2 +1,3 @@
-Enter a number: 1
-Prime Number can not be zero or less than one.
+Enter a number1: 2
+Enter a number2: 15
+2 3 5 7 11 13 
